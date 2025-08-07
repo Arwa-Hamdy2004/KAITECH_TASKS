@@ -1,0 +1,179 @@
+{
+    "organized_readings": {
+        "S1": [
+            {
+                "timestamp": "2025-04-28 10:00",
+                "temperature": 35.2,
+                "stress": 12.1,
+                "displacement": 0.002
+            },
+            {
+                "timestamp": "2025-04-28 11:00",
+                "temperature": 36.1,
+                "stress": 12.5,
+                "displacement": 0.0021
+            },
+            {
+                "timestamp": "2025-04-28 12:00",
+                "temperature": 37.0,
+                "stress": 13.0,
+                "displacement": 0.0022
+            }
+        ],
+        "S2": [
+            {
+                "timestamp": "2025-04-28 10:00",
+                "temperature": 36.5,
+                "stress": 14.0,
+                "displacement": 0.003
+            },
+            {
+                "timestamp": "2025-04-28 11:00",
+                "temperature": 37.2,
+                "stress": 14.3,
+                "displacement": 0.0031
+            }
+        ],
+        "S3": [
+            {
+                "timestamp": "2025-04-28 10:00",
+                "temperature": 34.0,
+                "stress": 11.8,
+                "displacement": 0.0025
+            }
+        ]
+    },
+    "high_stress_sensors": [
+        "S2"
+    ],
+    "comparisons": [
+        {
+            "Sensor": "S1",
+            "Timestamp": "2025-04-28 10:00",
+            "Temperature": 35.2,
+            "Stress": 12.1,
+            "Displacement": 0.002
+        },
+        {
+            "Sensor": "S2",
+            "Timestamp": "2025-04-28 10:00",
+            "Temperature": 36.5,
+            "Stress": 14.0,
+            "Displacement": 0.003
+        },
+        {
+            "Sensor": "S1",
+            "Timestamp": "2025-04-28 11:00",
+            "Temperature": 36.1,
+            "Stress": 12.5,
+            "Displacement": 0.0021
+        },
+        {
+            "Sensor": "S3",
+            "Timestamp": "2025-04-28 10:00",
+            "Temperature": 34.0,
+            "Stress": 11.8,
+            "Displacement": 0.0025
+        },
+        {
+            "Sensor": "S2",
+            "Timestamp": "2025-04-28 11:00",
+            "Temperature": 37.2,
+            "Stress": 14.3,
+            "Displacement": 0.0031
+        },
+        {
+            "Sensor": "S1",
+            "Timestamp": "2025-04-28 12:00",
+            "Temperature": 37.0,
+            "Stress": 13.0,
+            "Displacement": 0.0022
+        }
+    ],
+    "summary": [
+        {
+            "Sensor": "S1",
+            "Max Temp": 37.0,
+            "Min Temp": 35.2,
+            "Avg Temp": 36.1,
+            "Max Stress": 13.0,
+            "Min Stress": 12.1,
+            "Avg Stress": 12.533333333333333,
+            "Max Displacement": 0.0022
+        },
+        {
+            "Sensor": "S2",
+            "Max Temp": 37.2,
+            "Min Temp": 36.5,
+            "Avg Temp": 36.85,
+            "Max Stress": 14.3,
+            "Min Stress": 14.0,
+            "Avg Stress": 14.15,
+            "Max Displacement": 0.0031
+        },
+        {
+            "Sensor": "S3",
+            "Max Temp": 34.0,
+            "Min Temp": 34.0,
+            "Avg Temp": 34.0,
+            "Max Stress": 11.8,
+            "Min Stress": 11.8,
+            "Avg Stress": 11.8,
+            "Max Displacement": 0.0025
+        }
+    ],
+    "grouped_data": {
+        "S1": [
+            [
+                "2025-04-28 12:00",
+                37.0,
+                13.0,
+                0.0022
+            ]
+        ],
+        "S2": [
+            [
+                "2025-04-28 11:00",
+                37.2,
+                14.3,
+                0.0031
+            ]
+        ],
+        "S3": [
+            [
+                "2025-04-28 10:00",
+                34.0,
+                11.8,
+                0.0025
+            ]
+        ]
+    },
+    "timestamps_sorted": [
+        "2025-04-28 10:00",
+        "2025-04-28 11:00",
+        "2025-04-28 12:00"
+    ],
+    "recent_readings": [
+        [
+            "S1",
+            "2025-04-28 12:00",
+            37.0,
+            13.0,
+            0.0022
+        ],
+        [
+            "S2",
+            "2025-04-28 11:00",
+            37.2,
+            14.3,
+            0.0031
+        ],
+        [
+            "S3",
+            "2025-04-28 10:00",
+            34.0,
+            11.8,
+            0.0025
+        ]
+    ]
+}
